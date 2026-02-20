@@ -1,0 +1,7 @@
+tunnel: securetasks
+credentials-file: /etc/cloudflared/credentials.json
+
+ingress:
+  - hostname: app.diego-campos-proyectos.work
+    service: http://127.0.0.1:80
+  - service: http_status:404
